@@ -1,0 +1,172 @@
+/* ===== Загальні стилі ===== */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #eafaf1; /* дуже світлий зелений фон */
+  margin: 0;
+  padding: 0;
+  color: #2c3e50;
+}
+
+.container {
+  display: flex;
+  gap: 25px;
+  padding: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ===== Ліва колонка — форма ===== */
+.form-container {
+  flex: 1.2;
+  background: #ffffff;
+  padding: 30px;       /* відступ всередині форми */
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+  box-sizing: border-box; /* важливо, щоб padding враховувався у ширину */
+}
+
+.form-container input,
+.form-container textarea {
+  width: 100%;           /* завжди 100% ширини контейнера */
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  border: 2px solid #bdc3c7;
+  border-radius: 10px;
+  font-size: 16px;
+  box-sizing: border-box; /* важливо, щоб padding не розширював поле */
+  transition: all 0.3s ease;
+}
+
+
+.form-container input:focus,
+.form-container textarea:focus {
+  border-color: #2ecc71; /* зелений при фокусі */
+  outline: none;
+  box-shadow: 0 0 8px rgba(46, 204, 113, 0.3);
+}
+
+.form-container button {
+  padding: 14px 28px;
+  border: none;
+  border-radius: 10px;
+  background: #2ecc71; /* зелена кнопка */
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.form-container button:hover {
+  background: #27ae60;
+  transform: translateY(-2px);
+}
+
+/* ===== Права колонка — пошук + список ===== */
+.right-panel {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ===== Пошук ===== */
+.search-bar {
+  display: flex;
+  gap: 10px;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 2px solid #bdc3c7;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.search-bar input:focus {
+  border-color: #2ecc71;
+  box-shadow: 0 0 8px rgba(46, 204, 113, 0.3);
+  outline: none;
+}
+
+.search-bar button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #2ecc71;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.search-bar button:hover {
+  background: #27ae60;
+  transform: translateY(-2px);
+}
+
+/* ===== Список задач ===== */
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  padding: 15px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+}
+
+.task-item:hover {
+  transform: translateY(-2px);
+}
+
+.task-checkbox {
+  margin-right: 15px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.task-checkbox:hover {
+  transform: scale(1.2);
+}
+
+.task-info h2 {
+  margin: 0;
+  font-size: 18px;
+  color: #2c3e50;
+}
+
+.task-info p {
+  margin: 5px 0 0 0;
+  font-size: 14px;
+  color: #7f8c8d;
+}
+
+.task-info p:nth-child(3) {
+  font-size: 12px;
+  color: #95a5a6;
+}
+
+.delete {
+  margin-left: auto;
+  background: #e74c3c;
+  border: none;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.delete:hover {
+  background: #c0392b;
+  transform: translateY(-2px);
+}
